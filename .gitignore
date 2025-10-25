@@ -1,0 +1,25 @@
+# Build results
+bin/
+obj/
+logs/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# User-specific files
+config.yaml
+*.log
+
+# Windows
+Thumbs.db
+Desktop.ini
